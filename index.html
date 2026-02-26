@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glowing Task Manager</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css?v=2">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- LEFT SIDEBAR -->
+        <nav class="sidebar">
+            <div class="sidebar-top">
+                <div class="logo">
+                    <div class="logo-squares">
+                        <span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+                <div class="nav-items">
+                    <a href="#" class="nav-item active" title="Home">
+                        <i class="ph-fill ph-house"></i>
+                    </a>
+                    <a href="#" class="nav-item" title="Calendar">
+                        <i class="ph ph-calendar-blank"></i>
+                    </a>
+                    <a href="#" class="nav-item" title="Projects">
+                        <i class="ph ph-folder-simple"></i>
+                    </a>
+                    <a href="#" class="nav-item" title="Analytics">
+                        <i class="ph ph-trend-up"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" title="Settings">
+                    <i class="ph-fill ph-gear"></i>
+                </a>
+                <div class="user-avatar">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="User">
+                </div>
+            </div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="ph ph-plus-circle"></i>
+                    <input type="text" id="task-input" placeholder="Add a new glowing task...">
+                    <select id="task-priority" class="task-select">
+                        <option value="low">Low Priority</option>
+                        <option value="medium" selected>Med Priority</option>
+                        <option value="high">High Priority</option>
+                    </select>
+                    <div class="divider"></div>
+                    <select id="task-category" class="task-select">
+                        <option value="personal">Personal</option>
+                        <option value="design">Design</option>
+                        <option value="development">Development</option>
+                    </select>
+                    <button class="cmd-k" id="add-task-btn" title="Add Task">
+                        Enter
+                    </button>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" title="Notifications">
+                        <i class="ph-fill ph-bell"></i>
+                    </button>
+                    <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                        <i class="ph-fill ph-sun" id="theme-icon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero-card">
+                <div class="hero-content">
+                    <h1>My Day</h1>
+                    <p class="subtitle" id="date-subtitle">Tuesday, October 24th &bull; 0 tasks remaining</p>
+                </div>
+                <div class="hero-progress">
+                    <div class="progress-ring">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="ring-bg" cx="50" cy="50" r="45"></circle>
+                            <circle class="ring-fill" id="progress-fill" cx="50" cy="50" r="45"></circle>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="percentage" id="progress-text">0%</span>
+                            <span class="label">DONE</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filters -->
+            <section class="task-filters">
+                <div class="status-toggle">
+                    <button class="toggle-btn active" id="filter-pending">Pending</button>
+                    <button class="toggle-btn" id="filter-completed">Completed</button>
+                </div>
+                <div class="filter-dropdowns">
+                    <select class="dropdown-btn" id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="design">Design</option>
+                        <option value="development">Development</option>
+                        <option value="personal">Personal</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="task-grid" id="task-grid">
+                <!-- Task Cards will be dynamically inserted here -->
+            </section>
+        </main>
+
+    </div>
+
+    <script src="script.js?v=3"></script>
+</body>
+
+</html>
