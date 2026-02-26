@@ -1,6 +1,6 @@
 # Glowing Task Manager
 
-![App Preview](https://i.imgur.com/kX5q4bQ.jpg) <!-- Note: Add a real screenshot here later! -->
+![alt text](image.png)
 
 A clean, responsive, glass-morphism inspired Personal Productivity Web App designed to help you organize your day with blazing speed. It stores all your tasks directly in your browser's local storage so you never lose track of your work!
 
@@ -35,5 +35,4 @@ Since this is a lightweight frontend application, no complex backend installatio
 - `styles.css`: All the glowing aesthetics, animations, and responsive layout rules.
 - `script.js`: The brains of the operation connecting user inputs to local storage databases. 
 
----
-*Created with ❤️ for peak productivity.*
+
